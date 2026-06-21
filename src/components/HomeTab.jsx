@@ -87,7 +87,7 @@ export default function HomeTab({ setActiveTab }) {
                   />
 
                   <span className="absolute bottom-3 left-3 rounded-lg bg-slate-950/85 px-3 py-2 text-xs font-bold text-blue-200 shadow-sm backdrop-blur-sm">
-                    Khánh Ly
+                    Thảo Vân
                   </span>
                 </div>
               </div>
